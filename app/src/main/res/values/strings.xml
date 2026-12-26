@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Background video recorder</string>
+    <string name="app_tagline">Private. Simple. Yours.</string>
+    <string name="app_intro">Background video recorder is a simple video recorder designed to give you control over your recordings and where they\'re stored.</string>
+    <string name="grant_permissions">Continue</string>
+    <string name="front_camera">FRONT</string>
+    <string name="rear_camera">REAR</string>
+    <string name="ultrawide_camera">ULTRAWIDE</string>
+    <string name="private_recordings">Private Recordings</string>
+    <string name="recording_notification_title">Recording in progress</string>
+    <string name="recording_notification_text">Background video recorder is actively recording video</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Background video recorder",
+  "description": "Minimalist, privacy-conscious video recorder with camera switching, custom resolutions, and private storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
